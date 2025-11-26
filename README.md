@@ -17,4 +17,5 @@ evidencia_analisis_produccion_huevos/
 │       ├── ![Productividad Promedio por año](https://github.com/user-attachments/assets/ccca5c37-1958-46b2-9ade-8d8187584879)
 │     
 │
-└── 📄README.md 
+└── 📄README.md [Acceso directo al README de producción de huevos](https://github.com/fernandasotocu-hue/Producci-n-de-huevos-README/blob/main/README.md)
+
