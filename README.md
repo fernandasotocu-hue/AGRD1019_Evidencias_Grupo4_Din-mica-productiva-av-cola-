@@ -5,7 +5,7 @@ evidencia_analisis_produccion_huevos/
 │   └── [Documento Excel en línea](https://docs.google.com/spreadsheets/d/1ReK-xgUQakWLWhysU-1PgxBsfd8exCj0gSyWM8EJYhE/edit?usp=sharing)
 │
 ├── 📜 2_SCRIPTS/
-│   └── analisis_produccion_huevos.R
+│   └── [Acceso directo al README de producción de huevos](https://github.com/fernandasotocu-hue/Script.R/blob/main/README.md)
 │
 ├── 📈 3_RESULTADOS/
 │   ├── 📁 tablas/
